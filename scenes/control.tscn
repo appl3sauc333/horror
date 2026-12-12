@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cq03fb7pysccf"]
+
+[ext_resource type="PackedScene" uid="uid://cbedjfrx00yxo" path="res://scenes/main.tscn" id="1_5p55f"]
+
+[node name="Control" type="Control" unique_id=1430635298]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AcceptDialog" type="AcceptDialog" parent="." unique_id=1316928584]
+
+[node name="Node2D" parent="." unique_id=1275772799 instance=ExtResource("1_5p55f")]
