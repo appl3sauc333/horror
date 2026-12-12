@@ -256,6 +256,8 @@ autoplay = "default"
 
 [node name="hitbox" type="Area2D" parent="marco" unique_id=1672759220]
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="marco/hitbox" unique_id=1563119772]
+
 [node name="State-Machine-Marco" type="Node" parent="marco" unique_id=1214276484]
 script = ExtResource("7_o6xl0")
 
